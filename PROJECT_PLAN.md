@@ -1,17 +1,19 @@
-# KẾ HOẠCH DỰ ÁN VIRTUAL CAMERA LIVESTREAM
+# KẾ HOẠCH DỰ ÁN ANDROID VIRTUAL CAMERA LIVESTREAM
 
 ## THÔNG TIN DỰ ÁN
-- **Tên dự án**: Virtual Camera for TikTok/Shopee Livestream
+- **Tên dự án**: Android Virtual Camera for TikTok/Shopee Livestream
+- **Platform**: Android Mobile Application
 - **Ngân sách**: 17.000.000 VND
 - **Thời gian**: 21 ngày (3 tuần)
 - **Ngày bắt đầu**: 02/09/2025
 - **Ngày kết thúc dự kiến**: 23/09/2025
 
 ## MỤC TIÊU DỰ ÁN
-Phát triển ứng dụng Virtual Camera cho phép:
-- Phát video/hình ảnh có sẵn thông qua camera ảo (vcam)
-- Tích hợp với Streamlabs để livestream lên TikTok/Shopee
-- Tạo hiệu ứng livestream thật từ video có sẵn
+Phát triển ứng dụng Android cho phép:
+- Phát video/hình ảnh có sẵn trong thư viện điện thoại qua camera ảo
+- Tích hợp trực tiếp với TikTok và Shopee Live streaming
+- Tạo hiệu ứng livestream thật từ video có sẵn trên điện thoại
+- Sử dụng Android Camera2 API để override camera input
 
 ## PHÂN CHIA CÔNG VIỆC THEO GIAI ĐOẠN
 
@@ -19,15 +21,15 @@ Phát triển ứng dụng Virtual Camera cho phép:
 
 #### Ngày 1-2: PHÂN TÍCH & THIẾT KẾ
 **Mục tiêu:**
-- [ ] Research virtual camera technologies trên Windows
-- [ ] Phân tích workflow: Video Files → VCam → Streamlabs → TikTok
-- [ ] Thiết kế kiến trúc hệ thống
-- [ ] Lựa chọn tech stack và libraries
+- [ ] Research Android Camera2 API và virtual camera implementation
+- [ ] Phân tích cách TikTok và Shopee apps access camera trên Android
+- [ ] Nghiên cứu Android service và background processing
+- [ ] Thiết kế app architecture và UI/UX wireframes
 
 **Deliverables:**
-- Document thiết kế hệ thống
-- Tech stack specification
-- Project structure plan
+- Document thiết kế hệ thống Android
+- UI/UX mockups
+- Technical approach specification
 
 #### Ngày 3: SETUP MÔI TRƯỜNG
 **Mục tiêu:**
